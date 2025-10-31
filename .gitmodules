@@ -1,0 +1,3 @@
+[submodule "lib/p5drawinglib"]
+	path = lib/p5drawinglib
+	url = git@github.com:sideb0ard/p5drawinglib.git
